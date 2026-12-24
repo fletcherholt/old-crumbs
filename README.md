@@ -33,7 +33,7 @@ Leave the site's own theme on Crumbs Dark. Old Crumbs is built on top of it.
 Crumbs has an "External stylesheet URL" box under Site Appearance Settings. Paste this in and save your profile.
 
 ```
-https://cdn.jsdelivr.net/gh/fletcherholt/old-crumbs@main/old-crumbs-hosted.css
+https://cdn.jsdelivr.net/gh/fletcherholt/old-crumbs/old-crumbs-hosted.css
 ```
 
 The box only works while Crumbs Dark is selected. Your browser can hold on to the file for a week, so updates turn up later than they do in Stylus.
