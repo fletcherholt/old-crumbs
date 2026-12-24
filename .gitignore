@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+._*
+old-crumbs.css
+mock/
+preview/
+ref/
+v1/
+work/
