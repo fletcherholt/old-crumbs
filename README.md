@@ -8,7 +8,7 @@
 
 A dark theme for [Crumbs](https://crumbs.wtf) that looks like an old frameset site. The menu sits in a frame down the left, the headings have their own pixel typeface, and the home page stops scrolling sideways.
 
-[![install](https://img.shields.io/badge/install-Stylus-e0bd84?style=flat-square)](#install)
+[![install](https://img.shields.io/badge/install-Stylus-e0bd84?style=flat-square)](https://github.com/fletcherholt/old-crumbs/raw/main/old-crumbs.user.css)
 [![licence](https://img.shields.io/badge/licence-MIT-a9b27a?style=flat-square)](LICENSE)
 
 <br>
@@ -20,17 +20,23 @@ A dark theme for [Crumbs](https://crumbs.wtf) that looks like an old frameset si
 ## Install
 
 1. Add Stylus to [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/styl-us/) or [Chrome](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne).
-2. In Stylus, tick "as UserCSS" and pick "Write new style".
-3. Replace what's there with everything in [old-crumbs.user.css](old-crumbs.user.css), then save.
+2. Open [old-crumbs.user.css](https://github.com/fletcherholt/old-crumbs/raw/main/old-crumbs.user.css). Stylus shows an install page for it.
+3. Press Install, then reload Crumbs.
+
+If you get a page of plain text in step 2, copy it all. In Stylus, tick "as UserCSS", pick "Write new style", paste over what's there and save.
 
 Leave the site's own theme on Crumbs Dark. Old Crumbs is built on top of it.
 
 <details>
 <summary>Without an extension</summary>
 
-Crumbs has an "External stylesheet URL" box under Site Appearance Settings. Put [old-crumbs-hosted.css](old-crumbs-hosted.css) on any host that serves it as `text/css` and paste the address in. The box only works while Crumbs Dark is selected.
+Crumbs has an "External stylesheet URL" box under Site Appearance Settings. Paste this in and save your profile.
 
-I haven't tried this route on the live site yet.
+```
+https://cdn.jsdelivr.net/gh/fletcherholt/old-crumbs@main/old-crumbs-hosted.css
+```
+
+The box only works while Crumbs Dark is selected. Your browser can hold on to the file for a week, so updates turn up later than they do in Stylus.
 
 </details>
 
